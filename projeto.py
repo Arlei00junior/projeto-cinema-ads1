@@ -555,9 +555,9 @@ def menu_principal():
 
         # Encaminha o usuário para a área de cliente.
         if opcao == 1:
-            print("1) SALA 1 |FILME: {salas[1]["filme"]} | HORÁRIO: {salas[1]["horario"]} ")
+            print(f"1) SALA 1 |FILME: {salas[1]["filme"]} | HORÁRIO: {salas[1]["horario"]} ")
             print("==============================================================")
-            print("2) SALA 2 |FILME: {salas[2]["filme"]} | HORÁRIO: {salas[2]["horario"]}")
+            print(f"2) SALA 2 |FILME: {salas[2]["filme"]} | HORÁRIO: {salas[2]["horario"]}")
             print("==============================================================")
             print(f"3) SALA 3 |FILME: {salas[3]["filme"]} | HORÁRIO: {salas[3]["horario"]}")
             print("==============================================================")
