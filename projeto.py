@@ -555,11 +555,11 @@ def menu_principal():
 
         # Encaminha o usuário para a área de cliente.
         if opcao == 1:
-            print("1) SALA 1 |FILME:Shrek 5 | HORÁRIO: 18:30 ")
+            print("1) SALA 1 |FILME: {sala[1]["filme"]} | HORÁRIO: {sala[1]["horario"]} ")
             print("==============================================================")
-            print("2) SALA 2 |FILME: Vingadores: Doutor Destino | HORÁRIO: 17:00")
+            print("2) SALA 2 |FILME: {sala[2]["filme"]} | HORÁRIO: {sala[2]["horario"]}")
             print("==============================================================")
-            print("3) SALA 3 |FILME: Jumanji: Mundo Real | HORÁRIO:21:00")
+            print(f"3) SALA 3 |FILME: {sala[3]["filme"]} | HORÁRIO: {sala[3]["horario"]}")
             print("==============================================================")
             sala = int(input("Digite a sala de cinema que deseja consultar: "))
             area_cliente(sala)
